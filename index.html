@@ -56,15 +56,15 @@
                 </div>
             </nav>
             <!-- Header-->
-            <header class="bg-dark py-5">
+            <header class="hero-header d-flex align-items-center">
                 <div class="container px-5">
-                    <div class="row gx-5 align-items-center justify-content-center">
-                        <div class="col-lg-8 col-xl-7 col-xxl-6">
+                    <div class="row gx-5 align-items-center">
+                        <div class="col-lg-8 col-xl-6">
                             <div class="my-5 text-center text-xl-start">
                                 <h1 class="display-5 fw-bolder text-white mb-2">
                                     Stay connected. Stay safe. Help the community when Disaster Strikes.
                                 </h1>
-                                <p class="lead fw-normal text-white-50 mb-4">
+                                <p class="lead fw-normal text-white mb-4">
                                     A social platform for citizens to make themselves safe, report damage, and request
                                     immediate aid during emergencies.
                                 </p>
@@ -73,12 +73,6 @@
                                     <a class="btn btn-outline-light btn-lg px-4" data-bs-toggle="modal" data-bs-target="#contactModal">Join the Beta / Sign up</a>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-xl-5 col-xxl-6 d-none d-xl-block text-center">
-                            <img
-                                class="img-fluid rounded-3 my-5"
-                                src="https://media.istockphoto.com/id/1472932742/photo/group-of-multigenerational-people-hugging-each-others-support-multiracial-and-diversity.jpg?s=612x612&w=0&k=20&c=Zm1MthU_G_LzfjBFBaMORRnuBhMsCjPQ38Ksfg4zl9g="
-                                alt="helping the community" />
                         </div>
                     </div>
                 </div>
@@ -159,18 +153,18 @@
                             class="d-flex align-items-center justify-content-between flex-column flex-xl-row text-center text-xl-start">
                             <div class="mb-4 mb-xl-0">
                                 <div class="fs-3 fw-bold text-white">Join our community today.</div>
-                                <div class="text-white-50">Sign up to stay updated </div>
+                                <div class="text-white-50">send us a message </div>
                             </div>
                             <div class="ms-xl-4">
                                 <div class="input-group mb-2">
                                     <input
                                         class="form-control"
                                         type="text"
-                                        placeholder="Email address..."
-                                        aria-label="Email address..."
+                                        placeholder="Short message"
+                                        aria-label="short message"
                                         aria-describedby="button-newsletter" />
                                     <button class="btn btn-outline-light" id="button-newsletter" type="button">
-                                        Sign up
+                                        send
                                     </button>
                                 </div>
                                 <div class="small text-white-50">
@@ -222,7 +216,7 @@
     </div>
 </section>
             <!-- Testimonial section-->
-            <div class="py-5 bg-light">
+            <div class="py-5">
                 <div class="container px-5 my-5">
                     <div class="row gx-5 justify-content-center">
                         <div class="col-lg-10 col-xl-7">
@@ -249,10 +243,10 @@
                 <div class="row align-items-center justify-content-between flex-column flex-sm-row">
                     <div class="col-auto"><div class="small m-0 text-white">Copyright &copy; AEGIS 2026</div></div>
                     <div class="col-auto">
-                        <a class="link-light small" href="pages/privacy.html">Privacy</a>
+                        <a class="link-light small" href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy</a>
                         <span class="text-white mx-1">&middot;</span>
-                        <a class="link-light small" href="pages/terms.html">Terms</a>
-                        <span class="text-white mx-1">&middot;</span>
+                        <a class="link-light small" href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms</a>
+                        <span class="text-white mx-1">&middot;</span> 
                         <a class="link-light small" href="pages/about.html">Contact</a>
                     </div>
                 </div>
@@ -327,13 +321,189 @@
                                     <!-- an error submitting the form-->
                                     <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3">Error sending message!</div></div>
                                     <!-- Submit Button-->
-                                    <div class="d-grid"><button class="btn btn-primary btn-lg disabled" id="submitButton" type="submit">Submit</button></div>
+                                    <div class="d-grid"><button class="btn btn-primary btn-lg" id="submitButton" type="submit">Submit</button></div>
                                 </form>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+            </div>
+        </div>
+        <!--Privacy Policy Modal-->
+        <div class="modal fade" id="privacyModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Privacy Policy</h5>
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+            <!-- Page Content-->
+            <div class="py-5">   
+            <div class="container px-5 my-4">
+                <div class="text-center mb-5">
+                        <h2 class="fw-bolder">PRIVACY POLICY</h2>
+                </div>
+
+            <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                <div class="text-muted mb-0">
+                    <p>Welcome to AEGIS! We are committed to protecting your privacy while providing life-saving community connection tools during emergencies. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website, sign up for updates, or use our application.</p>
+                </div>
+            </div>
+                
+            <div class="alert alert-danger mb-4">
+                <strong>Quick Summary:</strong>
+                    We collect only the information needed to provide emergency
+                    communication, safety check-ins, disaster reporting, and aid requests.
+                    We do not sell your personal data.
+            </div>
+            
+            <div class="mx-auto" style="max-width: 900px">
+            <!--Information Collection-->
+                <div class="row gx-5 align-items-left mb-5 pb-4 border-bottom">
+                    <div class="col-12"> 
+                        <h3 class="fw-bold text-danger mb-3">
+                            <i class="bi bi-person-lines-fill"></i>
+                            Information We Collect
+                        </h3>
+                        <ul class="text-start">
+                            <li><strong>Account Information:</strong> Your name, phone number, email address, and emergency contact details should be provided during sign-up.</li>
+                            <li><strong>Location Data:</strong> We use geolocation data when you submit a safety check-in, geotag a damage report, or request aid wherein location tracking is activated only with your explicit permission.</li>
+                            <li><strong>User Posts and Content:</strong> The application uses status updates, photos of road or damage hazards, mutual aid requests, and community messages posted on the public feed or interactive map.</li>
+                            <li><strong>Device and Network Data:</strong> This includes basic device type, operating system, and signal strength indicators to enable low-bandwidth and SMS fallback functionality.</li>
+                        </ul>
+                    </div>
+                </div>
+        
+            <!-- Information Usage-->
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="col-12 align-items-center">
+                        <h3 class="fw-bold text-danger mb-3">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            How we use your Information
+                        </h3>
+                        <ul class="text-start">
+                            <li><strong>Emergency Coordination:</strong> Your information will be used display real-time safety check-ins, hazard reports, and mutual aid requests to nearby users and responders.</li>
+                            <li><strong>SMS Fallback:</strong> Your information will be used to deliver urgent notifications and maintain communication via SMS during low-bandwidth conditions.</li>
+                            <li><strong>Emergency Contact Notification:</strong> Your contact information will be used to alert your designated emergency contacts when you submit a safety check-in or request aid.</li>
+                        </ul>
+                    </div>
+                </div>
+            
+            <!-- Information Sharing-->
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="col-12">
+                    <h3 class="fw-bold text-danger mb-3">
+                        <i class="bi bi-people-fill"></i>
+                        How we share your Information
+                    </h3>
+                        <ul class="text-start">
+                            <li><strong>Public Community Feed:</strong> Posts, hazard photos, and mutual aid requests shared on the public feed or map are visible to other users.</li>
+                            <li><strong>Emergency Responders:</strong> Relevant location and damage data may be shared with authorized local emergency services to assist in relief efforts.</li>
+                            <li><strong>Zero Commercial Selling:</strong> We never sell or rent your personal details, phone number, or emergency contacts to third parties.</li>
+                        </ul>
+                    </div>
+                </div>
+            
+            <!-- Information Security-->
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="col-12">
+                    <h3 class="fw-bold text-danger mb-3">
+                        <i class="bi bi-shield-check"></i>
+                        How we handle your Data Security
+                    </h3>
+                        <ul class="text-start">
+                            <li><strong>Encryption and Safeguards:</strong> We implement standard encryption and access controls to protect your personal data and location history.</li>
+                            <li><strong>Location Permissions:</strong> Geolocation tracking is strictly opt-in and can be disabled anytime via your device settings.</li>
+                            <li><strong>Account Control:</strong> You may update or permanently delete your account, posts, and emergency contacts at any time.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            </div>
+            </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        
+        <div class="modal fade" id="termsModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Terms of Service</h5>
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+    <div class="modal-body">
+
+        <section class="py-5">
+            <!-- Page Content-->  
+            <div class="container px-5 my-4">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bolder">TERMS OF SERVICE</h2>
+                </div>
+
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="text-muted mb-0">
+                        <p>Welcome to AEGIS! By accessing our website or using our emergency response application, you agree to follow these Terms of Service. These rules help keep our community feed reliable, safe, and focused on real-time disaster coordination.</p>
+                    </div>
+                </div>
+                
+                <!--Acceptable Use-->
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="col-12">
+                        <h2>Acceptable Use</h2>
+                        <ul class="text-start">
+                            <li><strong>Truthful Reporting:</strong> You agree to only submit accurate safety check-ins, hazard reports, and mutual aid requests to prevent panic and misinformation.</li>
+                            <li><strong>No Spam or False Alarms:</strong> Posting fake emergencies, prank SOS alerts, or unrelated promotional content is strictly prohibited and will result in immediate account suspension.</li>
+                            <li><strong>Respectful Mutual Aid:</strong> Users offering or requesting food, water, shelter, or rescue assistance must interact honestly and respectfully with neighbors and responders.</li>
+                        </ul>
+                    </div>
+                </div>
+            
+                <!--User Accounts-->
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="col-12">
+                        <h2>User Accounts</h2>
+                        <ul class="text-start">
+                            <li><strong>Accurate Information:</strong> You are responsible for keeping your contact details and designated emergency contacts accurate and up to date.</li>
+                            <li><strong>Account Security:</strong> You are responsible for maintaining the security of your login credentials and any activity submitted under your account.</li>
+                            <li><strong>Verified Agency Accounts:</strong> Only authorized Barangay officials, Local Government Units (LGUs), and verified response agencies may apply for official broadcast privileges.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!--Service Limitations-->
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="col-12">
+                        <h2>Emergency Disclaimers</h2>
+                        <ul class="text-start">
+                            <li><strong>Not a Replacement for 911:</strong> AEGIS is a community coordination tool and does not replace official emergency hotlines (such as 911, local fire, police, or medical dispatch). Always contact official responders directly in life-threatening situations.</li>
+                            <li><strong>Network Availability:</strong> While we provide Low Bandwidth Mode and SMS fallback, message delivery depends on third-party mobile carriers and local network infrastructure during severe disasters.</li>
+                            <li><strong>Crowdsourced Data:</strong> Hazard pins and road status updates are submitted by community members and may change rapidly before being verified.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!--Updates and Termination-->
+                <div class="row gx-5 align-items-center mb-5 pb-4 border-bottom">
+                    <div class="col-12">
+                        <h2>Content Moderation</h2>
+                        <ul class="text-start">
+                            <li><strong>Content Removal:</strong> We reserve the right to remove unverified, harmful, or misleading posts that disrupt emergency response efforts.</li>
+                            <li><strong>Changes to Terms:</strong> As AEGIS continues to develop, we may update these Terms of Service and notify users of major changes on our website.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+</div>
             </div>
         </div>
     </body>

@@ -91,6 +91,13 @@
   }
 }
 
+section,
+.container,
+.container-fluid,
+main {
+    background: transparent !important;
+}
+
 body {
   margin: 0;
   font-family: var(--bs-body-font-family);
@@ -3482,6 +3489,35 @@ textarea.form-control-lg {
   white-space: nowrap;
 }
 
+.hero-header {
+    min-height: 600px;
+    position: relative;
+    color: #fff;
+    /* Layer 1 (top): red gradient, solid on the left, transparent on the right
+       Layer 2 (bottom): the photo */
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(139, 30, 26, 0.95) 0%,
+            rgba(139, 30, 26, 0.85) 35%,
+            rgba(139, 30, 26, 0.35) 65%,
+            rgba(139, 30, 26, 0) 100%
+        ),
+        url("https://blr.com/app/uploads/2023/07/essential-steps-to-safely-respond-to-natural-disasters.jpg");
+    background-size: cover;       /* fill the whole header */
+    background-position: center right;  /* keep the people visible on the right */
+    background-repeat: no-repeat;
+}
+
+/* On phones the text spans the full width, so darken the whole image */
+@media (max-width: 991.98px) {
+    .hero-header {
+        background-image:
+            linear-gradient(rgba(139, 30, 26, 0.85), rgba(139, 30, 26, 0.85)),
+            url("https://blr.com/app/uploads/2023/07/essential-steps-to-safely-respond-to-natural-disasters.jpg");
+    }
+}
+
 .dropdown-item-text {
   display: block;
   padding: var(--bs-dropdown-item-padding-y) var(--bs-dropdown-item-padding-x);
@@ -4145,6 +4181,16 @@ textarea.form-control-lg {
   --bs-navbar-brand-hover-color: #fff;
   --bs-navbar-toggler-border-color: rgba(255, 255, 255, 0.1);
   --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3) !important;
 }
 
 .card {
@@ -5268,6 +5314,11 @@ textarea.form-control-lg {
   overflow-x: hidden;
   overflow-y: auto;
   outline: 0;
+}
+
+.modal-body {
+    font-size: 1rem;
+    line-height: 1.8;
 }
 
 .modal-dialog {
@@ -10833,6 +10884,23 @@ html {
   height: 100%;
 }
 
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    text-align: center;
+    line-height: 1.5;
+    margin: 0 auto; 
+    color: var(--text);
+    background-color: var(--white);
+    max-width: var(--max-width);
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+    url('https://knowascc.asean.org/files/media/2024/04/issue30-08-03-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
 .feature {
   display: inline-flex;
   align-items: center;
@@ -10840,6 +10908,11 @@ html {
   height: 3rem;
   width: 3rem;
   font-size: 1.5rem;
+}
+
+.feature-img {
+    max-height: 250px;  
+    width: auto;
 }
 
 #features h5 {
