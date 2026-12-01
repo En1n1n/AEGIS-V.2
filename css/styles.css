@@ -5316,6 +5316,21 @@ textarea.form-control-lg {
   outline: 0;
 }
 
+#logo {
+    width: 95px;
+    height: auto;
+  }
+
+.photo{
+    width: 300px;
+    height: auto;
+}
+
+.tempsizefix{
+  width: 270px;
+  height: 221px;
+}
+
 .modal-body {
     font-size: 1rem;
     line-height: 1.8;
